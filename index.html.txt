@@ -1,0 +1,63 @@
+Act as a senior UI/UX designer and frontend web developer. Build a modern, sleek, high-performing developer portfolio website using pure, semantic HTML5, modern CSS3 (CSS Variables, Flexbox, Grid), and vanilla JavaScript (ES6+)—with zero external frameworks required.
+
+### 1. Developer Profile & Brand Identity
+- **Name:** [Your Full Name]
+- **Role / Title:** [e.g., Full-Stack Web Developer / Frontend Engineer / Software Developer]
+- **Tagline / Bio:** [1-2 sentences describing what you build and your core focus, e.g., "I build fast, accessible, and user-centric web applications that turn complex problems into clean digital experiences."]
+- **Location & Status:** [e.g., Based in Sri Lanka • Open to freelance & full-time roles]
+- **Brand Tone:** Clean, technical, confident, and minimalist (inspired by Linear, Vercel, and Stripe).
+
+### 2. Visual Direction & Design System
+- **Theme:** Dark mode by default with an interactive Dark/Light theme toggle saved in `localStorage`.
+- **Color Palette (Dark Mode Default):**
+  - Background Primary: `#0A0A0F`
+  - Background Secondary / Cards: `#12121A` with subtle `1px solid rgba(255, 255, 255, 0.08)` borders
+  - Primary Accent: `#38BDF8` (Electric Cyan) or `#10B981` (Emerald)
+  - Text Primary: `#F8FAFC`, Text Muted: `#94A3B8`
+- **Typography:** Load Google Fonts (`Plus Jakarta Sans` or `Inter` for UI/headings, `JetBrains Mono` for code tags, tech badges, and subtle developer accents).
+- **Visual Polish:** Subtle glassmorphism on the sticky navbar, smooth hover micro-interactions on cards/buttons, and clean visual hierarchy.
+
+### 3. Page Structure & Sections
+Create a single-page layout with smooth anchor scrolling:
+1. **Sticky Navigation Bar:**
+   - Monogram/code-style logo (e.g., `<YourName />`), links (`About`, `Skills`, `Projects`, `Experience`, `Contact`), a Dark/Light theme toggle icon, and a `"Resume / CV"` button.
+   - Responsive mobile hamburger menu with smooth slide/fade drawer.
+2. **Hero Section:**
+   - Availability badge (e.g., `"Available for work"` with a subtle pulsing green dot).
+   - Bold H1 headline + brief value-driven subheadline.
+   - Two CTA buttons: `"View My Projects"` (primary) and `"Get in Touch"` (secondary outline), plus social icon links (GitHub, LinkedIn, X/Twitter, Email).
+   - Right-side visual: A sleek, stylized interactive terminal/code card displaying a JSON/JS object of developer stats, stack, and current focus.
+3. **About & Tech Stack Section:**
+   - Concise 2-paragraph developer story highlighting problem-solving mindset and engineering approach.
+   - Categorized Tech Stack grid with clean badges/icons:
+     - **Frontend:** [e.g., HTML5, CSS3, JavaScript (ES6+), React, Tailwind CSS]
+     - **Backend & Database:** [e.g., Node.js, Python, PHP, MySQL, MongoDB]
+     - **Tools & Workflow:** [e.g., Git, GitHub, Docker, VS Code, Figma, Linux]
+4. **Featured Projects Section (with Interactive Filter):**
+   - Filter buttons (`All`, `Frontend`, `Full-Stack`, `Tools`) powered by vanilla JavaScript.
+   - Include [4-6] project cards in a responsive CSS Grid. Each card must feature:
+     - Project preview thumbnail placeholder (styled gradient/mockup frame)
+     - Project title & 2-sentence problem/solution description
+     - Tech stack tags (e.g., `HTML`, `CSS`, `JavaScript`, `API`)
+     - Two action links: `Live Demo` (external link icon) and `Source Code` (GitHub icon)
+5. **Experience & Education Timeline:**
+   - Clean vertical timeline showcasing [Work Experience, Freelance Work, Hackathons, or Education/Certifications] with dates, roles, and 2-3 bullet points of measurable impact.
+6. **Contact Section:**
+   - Direct call-to-action encouraging collaboration or hiring.
+   - Interactive contact form (`Name`, `Email`, `Subject`, `Message`) with client-side JavaScript validation and a clean success/error status message.
+   - One-click `"Copy Email"` button with a `"Copied!"` toast notification.
+7. **Footer:**
+   - Copyright notice, quick back-to-top button, and social links.
+
+### 4. Interactive JavaScript Features (Vanilla JS)
+- **Active Nav Highlighting:** Use `IntersectionObserver` to highlight the current section link in the navbar while scrolling.
+- **Scroll Reveal Animations:** Subtle fade-up animations as sections enter the viewport (respecting `prefers-reduced-motion`).
+- **Project Category Filtering:** Smoothly filter project cards without page reload.
+- **Theme Switcher:** Toggle between dark and light mode and persist preference in `localStorage`.
+- **Copy-to-Clipboard Email:** Instant copy with visual tooltip/toast feedback.
+
+### 5. File Structure & Code Standards
+Provide the complete, well-commented code separated cleanly into three files:
+1. `index.html` (Semantic HTML5, proper SEO meta tags, Open Graph tags, and accessible ARIA attributes)
+2. `style.css` (Organized with CSS custom properties, responsive breakpoints for mobile/tablet/desktop, zero horizontal overflow)
+3. `script.js` (Clean, modular, well-structured vanilla JavaScript)
